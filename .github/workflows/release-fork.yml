@@ -6,7 +6,7 @@ on:
       version:
         description: 'Version to publish'
         required: true
-        default: '1.13.0-rc01-patched'
+        default: '1.13.0-rc01-patched2'
   push:
     tags:
       - 'v*'
@@ -60,7 +60,7 @@ jobs:
             tag_name="$REF_NAME"
             release_version="${tag_name#v}"
           else
-            raw="${INPUT_VERSION:-1.13.0-rc01-patched}"
+            raw="${INPUT_VERSION:-1.13.0-rc01-patched2}"
             release_version="${raw#v}"
             tag_name="v${release_version}"
           fi
